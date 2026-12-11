@@ -1,0 +1,129 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    background-color: darkblue;
+    color: white;
+    padding: 25px;
+}
+
+.banner {
+    background-color: teal;
+    color: white;
+    padding: 8px;
+    font-weight: bold;
+}
+
+nav {
+    background-color: black;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+nav a:hover,
+nav a.active {
+    color: yellow;
+    font-weight: bold;
+}
+
+main {
+    padding: 40px;
+    min-height: 300px;
+}
+
+.product {
+    background-color: darkblue;
+    color: white;
+    padding: 15px;
+    margin: 15px auto;
+    width: 60%;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.product:hover {
+    background-color: #000055;
+    transform: scale(1.02);
+}
+
+.form-box {
+    background-color: white;
+    color: black;
+    padding: 20px;
+    margin: 20px auto;
+    width: 60%;
+    border-radius: 15px;
+    border: 2px solid darkblue;
+}
+
+.form-box input[type="text"],
+.form-box input[type="email"],
+.form-box textarea,
+.form-box select {
+    width: 80%;
+    padding: 8px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid gray;
+    font-family: Arial, sans-serif;
+}
+
+.compare-table {
+    margin: 25px auto;
+    width: 75%;
+    background-color: white;
+    border-collapse: collapse;
+}
+
+.compare-table th {
+    background-color: darkblue;
+    color: white;
+    padding: 10px;
+    border: 1px solid gray;
+}
+
+.compare-table td {
+    padding: 10px;
+    border: 1px solid gray;
+}
+
+.btn {
+    display: inline-block;
+    background-color: teal;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: darkcyan;
+}
+
+.next-page {
+    margin-top: 30px;
+}
+
+footer {
+    background-color: darkblue;
+    color: white;
+    padding: 15px;
+}
+
+img {
+    border-radius: 10px;
+    margin: 10px;
+    object-fit: cover;
+}
