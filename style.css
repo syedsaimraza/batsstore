@@ -7,7 +7,7 @@ body {
 }
 
 header {
-     background-image: url('CABAT.jpeg');
+    background-image: url('CABAT.jpeg');
     background-size: cover;
     background-position: center;
     min-height: 500px;
