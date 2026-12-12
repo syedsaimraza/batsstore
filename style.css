@@ -12,7 +12,7 @@ header {
 }
 
 .banner {
-    background-color: teal;
+    background-color: skyblue;
     color: white;
     padding: 8px;
     font-weight: bold;
@@ -126,4 +126,14 @@ img {
     border-radius: 10px;
     margin: 10px;
     object-fit: cover;
+}
+
+video {
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+    margin: 20px auto;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
