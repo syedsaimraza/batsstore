@@ -1,6 +1,7 @@
 body {
     background-color: #f4f4f4;
     font-family: Arial, sans-serif;
+    font-size: 30px;
     margin: 0;
     text-align: center;
 }
@@ -8,6 +9,7 @@ body {
 header {
     background-color: darkblue;
     color: white;
+    font-size: 40px;
     padding: 25px;
 }
 
@@ -43,6 +45,7 @@ main {
 .product {
     background-color: darkblue;
     color: white;
+    font-size: 26px;
     padding: 15px;
     margin: 15px auto;
     width: 60%;
@@ -67,6 +70,7 @@ main {
 
 .form-box input[type="text"],
 .form-box input[type="email"],
+.form-box input[type="number"],
 .form-box textarea,
 .form-box select {
     width: 80%;
